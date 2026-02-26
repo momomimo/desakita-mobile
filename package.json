@@ -11,7 +11,7 @@
     }
   },
   "dependencies": {
-    "cordova-android": "~7.0.0"
+    "cordova-android": "~14.0.1"
   },
   "devDependencies": {
     "cordova-plugin-whitelist": "1"
